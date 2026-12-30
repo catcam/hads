@@ -61,17 +61,15 @@ AI instruction at the top of every HADS document tells the model what to read an
 
 ## Before → After
 
-Best measured example from the current benchmark corpus. AI loads only what it needs.
+Measured on the API reference example (`cl100k_base` tokens). AI loads only what it needs; the rest stays in the file for humans.
 
-| | Full document | `[SPEC]` only |
-|--|--|--|
-| Tokens loaded | 1,704 | 1,079 |
-| Reduction | — | **36.68%** |
-| Information lost | — | **none** (facts intact) |
+| | Full document | `[SPEC]` + `[BUG]` | `[SPEC]` only |
+|--|--|--|--|
+| Tokens loaded | 1,704 | 1,366 | 1,079 |
+| Reduction | — | **19.8%** | 36.7% |
+| What is left out | — | context and rationale (`[NOTE]`), unverified items (`[?]`) | also known bugs and workarounds |
 
-The rest stays in the file for humans. One source. No duplication.
-
-*Measured on real documents using the [benchmark script](benchmark.py). Results vary by document type — API references and config docs reduce more, narrative docs less.*
+Across the four examples the mean reduction is 12.2% for `[SPEC]`+`[BUG]` and 24.3% for `[SPEC]` only; in six months of real sessions, `[SPEC]`+`[BUG]` would have removed 21.5%. In a 30-question test with three models, answers found in `[SPEC]` and `[BUG]` blocks stayed fully accurate after extraction, while answers that live only in `[NOTE]` were lost, so agents should fetch `[NOTE]` on demand. Details: [paper, Section 3](paper.md#3-evaluation-and-analysis); scripts and data in [`benchmarks/`](benchmarks/).
 
 ---
 
@@ -107,15 +105,16 @@ An AI reading this extracts: method, header format, expiry, refresh endpoint —
 hads/
 ├── README.md          — this file
 ├── SPEC.md            — full formal specification
-├── benchmark.py       — measures token reduction and accuracy per document
+├── paper.md           — position paper (evaluation, field data, limits)
+├── benchmarks/        — token and answer-quality benchmarks, questions, results
+├── hads/              — reference parser and LangChain loader
+├── validate.py        — validates a Markdown file against HADS spec
 ├── case-studies/
 │   └── polymarket-bot.md     — production AI agent codebase (48% token reduction)
-├── examples/
+├── docs/examples/
 │   ├── api-reference.md      — REST API documentation example
 │   ├── file-format.md        — binary file format example
 │   └── configuration.md     — configuration system example
-├── validator/
-│   └── validate.py    — validates a Markdown file against HADS spec
 └── LICENSE
 ```
 
@@ -139,9 +138,9 @@ Real-world measurements of HADS applied to production codebases:
 
 ## What it saves
 
-Savings scale linearly: **tokens saved/day = reads per day × document size × reduction**. The reduction is the only measured part: 7.91–36.68%, mean 24.34%, on the current example corpus.
+Savings scale linearly: **tokens saved/day = reads per day × document size × reduction**. The reduction is the only measured part: 12.2% (example corpus) to 21.5% (real sessions) for `[SPEC]`+`[BUG]` reading.
 
-Example: a 10-developer team whose agents read a 5,000-token doc 50 times per developer per day saves about 0.6M tokens/day, roughly $670/year at an illustrative $3 per million input tokens.
+Example: a 10-developer team whose agents read a 5,000-token doc 50 times per developer per day saves about 0.5M tokens/day, roughly $590/year at an illustrative $3 per million input tokens.
 
 The money is modest. The real benefit is context budget: in long agent sessions every token of documentation competes with code and conversation for the same window. See the [Polymarket case study](case-studies/polymarket-bot.md) (48% of context was version history).
 

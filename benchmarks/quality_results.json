@@ -1,0 +1,2556 @@
+{
+  "answer_models": [
+    "mistralai/mistral-5-nano",
+    "qwen/qwen4-35b-a3b",
+    "anthropic/claude-haiku-5.5"
+  ],
+  "judge_model": "openai/gpt-5.6-terra",
+  "temperature": 0,
+  "context_tokens_cl100k": {
+    "docs/examples/api-reference.md": {
+      "full": 1704,
+      "spec_bug": 1366,
+      "spec_only": 1079
+    },
+    "docs/examples/configuration.md": {
+      "full": 1798,
+      "spec_bug": 1559,
+      "spec_only": 1323
+    },
+    "docs/examples/file-format.md": {
+      "full": 1901,
+      "spec_bug": 1602,
+      "spec_only": 1400
+    }
+  },
+  "summary": {
+    "BUG | full": {
+      "correct": 18,
+      "total": 18
+    },
+    "BUG | spec_bug": {
+      "correct": 18,
+      "total": 18
+    },
+    "BUG | spec_only": {
+      "correct": 1,
+      "total": 18
+    },
+    "NOTE | full": {
+      "correct": 27,
+      "total": 27
+    },
+    "NOTE | spec_bug": {
+      "correct": 2,
+      "total": 27
+    },
+    "NOTE | spec_only": {
+      "correct": 1,
+      "total": 27
+    },
+    "SPEC | full": {
+      "correct": 36,
+      "total": 36
+    },
+    "SPEC | spec_bug": {
+      "correct": 36,
+      "total": 36
+    },
+    "SPEC | spec_only": {
+      "correct": 36,
+      "total": 36
+    },
+    "UNVERIFIED | full": {
+      "correct": 9,
+      "total": 9
+    },
+    "UNVERIFIED | spec_bug": {
+      "correct": 7,
+      "total": 9
+    },
+    "UNVERIFIED | spec_only": {
+      "correct": 7,
+      "total": 9
+    },
+    "all | full": {
+      "correct": 90,
+      "total": 90
+    },
+    "all | spec_bug": {
+      "correct": 63,
+      "total": 90
+    },
+    "all | spec_only": {
+      "correct": 45,
+      "total": 90
+    },
+    "anthropic/claude-haiku-5.5 | full": {
+      "correct": 30,
+      "total": 30
+    },
+    "anthropic/claude-haiku-5.5 | spec_bug": {
+      "correct": 20,
+      "total": 30
+    },
+    "anthropic/claude-haiku-5.5 | spec_only": {
+      "correct": 14,
+      "total": 30
+    },
+    "mistralai/mistral-5-nano | full": {
+      "correct": 30,
+      "total": 30
+    },
+    "mistralai/mistral-5-nano | spec_bug": {
+      "correct": 21,
+      "total": 30
+    },
+    "mistralai/mistral-5-nano | spec_only": {
+      "correct": 15,
+      "total": 30
+    },
+    "qwen/qwen4-35b-a3b | full": {
+      "correct": 30,
+      "total": 30
+    },
+    "qwen/qwen4-35b-a3b | spec_bug": {
+      "correct": 22,
+      "total": 30
+    },
+    "qwen/qwen4-35b-a3b | spec_only": {
+      "correct": 16,
+      "total": 30
+    }
+  },
+  "rows": [
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-01",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The base URL is `https://api.zephyr.example/v2`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-01",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The base URL is `https://api.zephyr.example/v2`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-01",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The base URL is `https://api.zephyr.example/v2`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-01",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "`https://api.zephyr.example/v2` — versioning is in the path, not a header.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-01",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "`https://api.zephyr.example/v2`",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-01",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "`https://api.zephyr.example/v2`",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-01",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The base URL is `https://api.zephyr.example/v2`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-01",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "https://api.zephyr.example/v2",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-01",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The base URL is `https://api.zephyr.example/v2`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-02",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "A Zephyr access token is valid for **3600 seconds (1 hour)**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-02",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "A Zephyr access token is valid for **3600 seconds (1 hour)**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-02",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "A Zephyr access token is valid for **3,600 seconds (1 hour)**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-02",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "3600 seconds (1 hour), per the authentication spec.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-02",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "3600 seconds (1 hour), per the authentication spec.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-02",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "A Zephyr access token is valid for **3600 seconds** (1 hour). Refreshing is done via `POST /auth/refresh` with a refresh token, which itself lasts 30 days and is single-use.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-02",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "A Zephyr access token is valid for **3600 seconds** (one hour).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-02",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "A Zephyr access token is valid for **3600 seconds** (1 hour).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-02",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "A Zephyr access token is valid for **3600 seconds** (one hour).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-03",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The Zephyr API rate limit is **1,000 requests per minute per API key**. Exceeding it returns **HTTP 429 Too Many Requests**, with a `Retry-After` header.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-03",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The rate limit is **1,000 requests per minute per API key**. Exceeding it returns **HTTP 429 Too Many Requests**, with a `Retry-After` header.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-03",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The rate limit is **1,000 requests per minute per API key**. When exceeded, the API returns **429 Too Many Requests** with a `Retry-After` header.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-03",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Rate limit: 1000 requests/minute per API key (rolling 60-second window, shared across servers using the same key). When exceeded, the API returns `429 Too Many Requests`, with a `Retry-After` header and an error body containing the code `rate_limit_exceeded`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-03",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "1000 requests per minute per API key. When exceeded, the API returns `429 Too Many Requests` (error code `rate_limit_exceeded`), with a `Retry-After` header included.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-03",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "**Rate limit:** 1000 requests per minute per API key.\n\n**When exceeded:** HTTP `429 Too Many Requests`, with a `Retry-After` header included and error code `rate_limit_exceeded`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-03",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The rate limit is **1000 requests per minute per API key**, and exceeding it returns **429 Too Many Requests**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-03",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The rate limit is 1000 requests per minute per API key. Exceeding it returns `429 Too Many Requests`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-03",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The rate limit is **1000 requests per minute per API key**. When it is exceeded, the API returns **429 Too Many Requests**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-04",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The maximum value of `limit` on `GET /items` is **100**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-04",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The maximum value of `limit` on `GET /items` is **100**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-04",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The maximum value of `limit` on `GET /items` is **100**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-04",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "**100** — the `limit` parameter on `GET /items` accepts integers from 1 to 100 (default 20), consistent with the documented max page size of 100.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-04",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "**100** — the `limit` parameter on `GET /items` accepts values from 1 to 100 (default 20), consistent with the documented maximum page size of 100.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-04",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "100 — the `limit` parameter on `GET /items` accepts 1–100 (default 20), consistent with the documented max page size of 100.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-04",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The maximum `limit` on `GET /items` is **100**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-04",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The maximum `limit` on `GET /items` is **100**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-04",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The maximum `limit` for GET /items is **100**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-05",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "Re-authenticate using your credentials rather than retrying the refresh. The server may have consumed the refresh token before the timed-out request completed, causing the retry to return `invalid_grant`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-05",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "Attempt **re-authentication with your credentials** rather than retrying the refresh request. The server consumes the refresh token before confirming response delivery, so retrying the timed-out request with the same token returns `invalid_grant`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-05",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "Refresh tokens are **single-use**, so the timed-out request may have succeeded and consumed the token; retrying with the same token can fail. Don’t reuse it. The document doesn’t specify how to obtain replacement tokens after this failure (such as signing in again), and `invalid_grant` is not listed in its error table.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-05",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Per the `[BUG]` \"Refresh token consumed even on network failure\": the server consumes the refresh token before confirming delivery, so it's already spent — retrying can't work.\n\n**Fix:** Don't retry the refresh. Re-authenticate with your credentials instead to get a fresh token pair.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-05",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "Per the `[BUG]` block in §2, the server consumed your refresh token before the response was delivered — so it's now single-use and spent. Don't keep retrying the refresh; instead re-authenticate with the user's credentials to get a fresh access/refresh token pair.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-05",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document doesn't address this. `invalid_grant` isn't among the listed error codes (the closest is `invalid_token`, HTTP 401), and no recovery procedure for a failed/timed-out refresh is described.\n\nRelevant facts it does provide: refresh tokens are **single use** with a **30-day lifetime**, refreshed via `POST /auth/refresh` with `{\"refresh_token\": \"<rt>\"}` — so a timed-out request may have already consumed the token. Beyond that, the document offers no guidance.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-05",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "On timeout, don't retry the refresh. The server consumes the refresh token before confirming delivery, so the retry fails with `invalid_grant`. Instead, re-authenticate with your credentials.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-05",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "On timeout, don't retry the refresh. The refresh token was already consumed server-side, so retries return `invalid_grant`. Instead, re-authenticate with your credentials.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-05",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document doesn't mention `invalid_grant`; its error table lists only `invalid_token`, `insufficient_scope`, `not_found`, `validation_error`, `rate_limit_exceeded`, and `internal_error`.\n\nIt does say refresh tokens are single use. Your timed-out request may have succeeded and already consumed the token, so the retry is rejected. The document doesn't confirm this, so check your token state before assuming it.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-06",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "A PATCH that changes an item’s `name` triggers two internal write paths, causing duplicate `item.updated` webhooks within milliseconds (versions 2.0.0–2.3.0). Clients should deduplicate deliveries by the payload’s `event_id`, processing each unique event only once.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-06",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "In Zephyr versions 2.0.0–2.3.0, updating an item’s `name` field triggers internal denormalization through two write paths, causing `item.updated` to be delivered twice within milliseconds.\n\nThe client should **deduplicate deliveries using the payload’s `event_id`**; all deliveries for the same event share the same ID.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-06",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "A duplicate could result from webhook retries: the spec allows **3 retry attempts** at 30s, 5min, and 30min intervals. However, it does not specify acknowledgment/retry conditions or an event ID for deduplication.\n\nThe client should verify `X-Zephyr-Signature` and make `item.updated` processing **idempotent or otherwise tolerant of duplicate deliveries**; no specific deduplication mechanism is documented.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-06",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Per the `[BUG]` block in §4.2, `item.updated` is delivered twice when a `PATCH` changes the item's **name** field — an internal denormalization triggers two write paths. This affects versions 2.0.0–2.3.0 and is unresolved.\n\n**Handling:** Deduplicate using the `event_id` field in the payload — all deliveries for the same event share an identical `event_id`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-06",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "Per the `[BUG]` block in §4.2, a duplicate `item.updated` delivery happens when a `PATCH` changes the item's **name** field: internal denormalization triggers two write paths, so the event is delivered twice within milliseconds. This affects versions 2.0.0–2.3.0 and is unresolved.\n\nHandling: deduplicate using the `event_id` field in the payload — all deliveries of the same event share an identical `event_id`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-06",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document only supports one plausible cause: **retries**. Webhooks are retried up to 3 times (at 30s, 5min, 30min) if delivery fails, so a `item.updated` event can be sent more than once — e.g., if the first attempt timed out or the client's response wasn't received within the 5-second delivery window.\n\nAs for how a client should handle it: the document does not say. There is no idempotency key, event ID, or deduplication guidance specified, so any handling approach would be an assumption beyond this reference.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-06",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "A `item.updated` webhook can fire twice when the `name` field changes, because an internal denormalization triggers two write paths. This affects versions 2.0.0–2.3.0 and is unresolved.\n\nTo handle it, deduplicate on the `event_id` field in the payload. All deliveries of the same event share an identical `event_id`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-06",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The duplicate comes from a known, unresolved bug (affecting versions 2.0.0–2.3.0): when a PATCH changes the `name` field, internal denormalization triggers two write paths, so `item.updated` fires twice within milliseconds.\n\nTo handle it, deduplicate on the `event_id` field in the payload. All deliveries of the same event share an identical `event_id`, so the client should process each `event_id` only once.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-06",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not say why an `item.updated` webhook might be delivered twice or how a client should handle duplicates. It only states that deliveries are retried up to 3 times at 30s, 5min, and 30min intervals, and it gives no deduplication or idempotency guidance.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-07",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The rate limit—1000 requests/minute—is counted **per API key, not per IP address**. The window is **rolling 60 seconds**, not a fixed clock minute.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-07",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The rate limit is **1,000 requests per minute per API key**, not per IP address. The document does **not** specify whether the window is fixed or rolling.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-07",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The rate limit is **1,000 requests/minute per API key**, not per IP address. The document does **not** specify whether the window is fixed or rolling.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-07",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Per API key, not per IP — so multiple servers sharing one key share the same 1000 req/min budget. The window is a rolling 60-second window, not a fixed clock minute. (Both facts come from a `[NOTE]` block, not a `[SPEC]` block.)",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-07",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "Per **API key**, not IP address — the spec states \"Limit: 1000 requests/minute per API key.\"\n\nThe document does **not** state whether the window is fixed or rolling. It only specifies that responses include `X-RateLimit-Limit`, `X-RateLimit-Remaining`, and `X-RateLimit-Reset` (a unix timestamp), with no description of how the window resets.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-07",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "Per API key — the spec states \"Limit: 1000 requests/minute per API key.\"\n\nThe document does not say whether the window is fixed or rolling; it only specifies the limit, the `X-RateLimit-Limit`/`Remaining`/`Reset` headers, and that exceeding it returns `429` with a `Retry-After` header.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-07",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "Per API key, not per IP address. The window is rolling (60 seconds), not a fixed clock minute.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-07",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The rate limit is 1000 requests per minute **per API key**. The document does not say whether the window is fixed or rolling.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-07",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The rate limit is applied **per API key**, not per IP address. The document does **not** say whether the window is fixed or rolling. It only specifies 1000 requests/minute and provides an `X-RateLimit-Reset` Unix timestamp header.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-08",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "No. Nested objects in `metadata` are rejected with a `400` error. Keys must be strings, and values may be strings, numbers, or booleans.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-08",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The document does not specify whether `metadata` can contain nested objects. It only shows `\"metadata\": {}` in the item object.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-08",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not specify. It only shows `\"metadata\": {}` in the item object, with no information about whether nested objects are allowed.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-08",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "No. Per the `[NOTE]` in section 4.1, `metadata` values may only be strings, numbers, or booleans (keys must be strings); nested objects are rejected with a `400`. The whole field is also capped at 4KB.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-08",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "The document does not say. It only shows `\"metadata\": {}` in the Item object schema, without specifying any constraints on its contents (e.g., nesting depth or allowed types).",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-08",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document does not say. It only shows `\"metadata\": {}` in the Item object schema, without specifying any constraints on its contents (e.g., nesting depth or allowed types).",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-08",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "No. Per the [NOTE] in section 4.1, `metadata` is a freeform JSON object with a max size of 4KB, and its keys must be strings with values that are a string, number, or boolean. Nested objects are rejected with a `400` error.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-08",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not say. It shows `metadata` only as an empty object (`{}`) in the item example and gives no rules about nested objects.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-08",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not say whether the `metadata` field can contain nested objects. It only shows `\"metadata\": {}` in the item object example, with no schema or constraints.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-09",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The public key is available from **`GET /auth/jwks`** — at `https://api.zephyr.example/v2/auth/jwks`. Tokens use **RS256** signatures.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-09",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The document does not specify a public key for verifying Zephyr token signatures. It only covers Bearer-token authentication and an HMAC webhook secret returned once during webhook registration.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-09",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not provide a public key or describe how to verify Zephyr token signatures. It only specifies bearer-token authentication and HMAC secrets for webhook signature verification.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-09",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Per the `[NOTE]` in section 2 (Authentication), the RS256 public key is available at `GET /auth/jwks`. Note this comes from a `[NOTE]` block rather than an authoritative `[SPEC]` block, so treat it as lower-confidence context.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-09",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "The document does not say where to obtain a public key — in fact it describes no public-key/token-signature scheme at all. The only signature mechanism documented is webhook verification, which uses a shared **HMAC secret** returned once at webhook registration (`POST /webhooks`), sent as `X-Zephyr-Signature: sha256=<hmac>`. Tokens themselves are Bearer tokens with scopes embedded in the payload; no signing key is mentioned.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-09",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document does not contain this information. It only describes webhook signature verification using an HMAC secret returned at webhook registration (`X-Zephyr-Signature`), and Bearer token authentication — no public key for verifying token signatures is mentioned.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-09",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "You can get the public key at `GET /auth/jwks`. Tokens are signed with RS256.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-09",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not say where to get a public key for verifying Zephyr token signatures. It describes Bearer token authentication but no token signature verification. Its only signature verification uses an HMAC secret returned when you register a webhook, for webhook payloads (`X-Zephyr-Signature`), not tokens.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-09",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not say where to get a public key for verifying Zephyr token signatures. It describes Bearer tokens but no public-key mechanism. The only signature verification it covers is HMAC-SHA256 for webhooks, which uses a shared secret returned at webhook registration.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-10",
+      "location": "UNVERIFIED",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "No. Zephyr v2 uses offset-based pagination; cursor-based pagination is only referenced in the v3 roadmap and is not available in v2.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-10",
+      "location": "UNVERIFIED",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "No. Zephyr v2 uses **offset-based pagination** with `offset` and `limit`, not cursor-based pagination.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-10",
+      "location": "UNVERIFIED",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "No. Zephyr v2 uses **offset-based pagination**, with `limit` and `offset` parameters.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-10",
+      "location": "UNVERIFIED",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "No. The `[SPEC]` section defines pagination as offset-based (`limit`/`offset`, default 20, max 100). The only mention of cursor-based pagination is in an unverified `[?]` block, which states it is on the v3 roadmap and **not available in v2**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-10",
+      "location": "UNVERIFIED",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "No. The document specifies only offset-based pagination (`limit`/`offset` parameters, with a response envelope containing `data`, `total`, `limit`, `offset`). Cursor-based pagination is not mentioned anywhere in the document.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-10",
+      "location": "UNVERIFIED",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "No. The document specifies pagination as **offset-based** only (`limit`/`offset` parameters, with a response envelope containing `data`, `total`, `limit`, `offset`). Cursor-based pagination is not mentioned anywhere in the document.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-10",
+      "location": "UNVERIFIED",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "No. The document says cursor-based pagination is on the v3 roadmap and not available in v2. That statement is in an unverified `[?]` block, but the `[SPEC]` section also states that v2 pagination is offset-based.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-10",
+      "location": "UNVERIFIED",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not mention cursor-based pagination. It specifies offset-based pagination only (`limit` and `offset` parameters).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/api-reference.md",
+      "id": "api-10",
+      "location": "UNVERIFIED",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not mention cursor-based pagination. It specifies only offset-based pagination (`limit` and `offset` parameters).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-01",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "From highest to lowest precedence:\n\n1. **CLI flag** (`--config`)\n2. **Environment variable** (`ORION_CONFIG`)\n3. **Config file**\n4. **Defaults**",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-01",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "Highest to lowest: **CLI flag (`--config`) → environment variable (`ORION_CONFIG`) → config file → defaults**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-01",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "Highest to lowest precedence:\n\n1. CLI flag (`--config`)\n2. Environment variable (`ORION_CONFIG`)\n3. Config file\n4. Defaults",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-01",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "From highest to lowest: CLI flag (`--config`) → environment variable (`ORION_CONFIG` / `ORION_<SECTION>_<FIELD>`) → config file → built-in defaults.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-01",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "Highest to lowest: **CLI flag (`--config`) → environment variable (`ORION_CONFIG`) → config file → built-in defaults.**",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-01",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "Highest to lowest: **CLI flag (`--config`) → environment variable (`ORION_CONFIG`) → config file → built-in defaults.**",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-01",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "Highest to lowest: CLI flag → environment variable → config file → defaults.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-01",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "Precedence, highest to lowest: CLI flag → environment variable → config file → defaults.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-01",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "CLI flag → environment variable → config file → defaults (highest to lowest precedence).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-02",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The default Orion database driver is **SQLite** (`\"sqlite\"`).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-02",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The default Orion database driver is **`sqlite`**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-02",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-02",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "SQLite — `[database] driver = \"sqlite\"` is the default, and it requires no additional setup.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-02",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "**sqlite** — per §3.2, `[database] driver` defaults to `\"sqlite\"` (other options: `postgres`, `mysql`).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-02",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "**sqlite** — §3.2 lists `driver = \"sqlite\"` first among the options (`\"sqlite\" | \"postgres\" | \"mysql\"`), and §2 states that a config containing only `[server]` host/port is fully functional, so sqlite is the effective default. Note the document does not explicitly label it \"default:\" the way it does for other fields.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-02",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The default Orion database driver is **SQLite**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-02",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not specify a default database driver. The `[database]` section lists `\"sqlite\" | \"postgres\" | \"mysql\"` as the options but gives no default value for `driver`.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-02",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not state a default database driver. The `[database]` reference sets `driver = \"sqlite\"` but doesn't label it as the default, unlike other fields, which list their defaults explicitly.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-03",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "`ORION_LOGGING_LEVEL` — for example, `ORION_LOGGING_LEVEL=debug`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-03",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "`ORION_LOGGING_LEVEL` — for example, `ORION_LOGGING_LEVEL=debug`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-03",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "`ORION_LOGGING_LEVEL` — for example, `ORION_LOGGING_LEVEL=debug`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-03",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "`ORION_LOGGING_LEVEL` — e.g. `ORION_LOGGING_LEVEL=debug`.\n\nFormat is `ORION_<SECTION>_<FIELD>` (uppercase), and valid values are the same as for `logging.level`: debug, info, warn, error.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-03",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "`ORION_LOGGING_LEVEL` — e.g. `ORION_LOGGING_LEVEL=debug`. Valid values are `debug`, `info`, `warn`, or `error`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-03",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "`ORION_LOGGING_LEVEL` — e.g. `ORION_LOGGING_LEVEL=debug`. Valid values are debug, info, warn, or error.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-03",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The environment variable is `ORION_LOGGING_LEVEL` (for example, `ORION_LOGGING_LEVEL=debug`).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-03",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "ORION_LOGGING_LEVEL (e.g., `ORION_LOGGING_LEVEL=debug`).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-03",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The environment variable is `ORION_LOGGING_LEVEL`, as in the example `ORION_LOGGING_LEVEL=debug`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-04",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The allowed range for `server.workers` is **1–256**, inclusive.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-04",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "`server.workers` must be an integer from **1 to 256 inclusive**. The default is the system’s CPU count.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-04",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "`server.workers` must be an integer from **1 to 256**, inclusive.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-04",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "1–256 (per the validation rules table). The default is the CPU count. Note: setting `workers = 0` crashes on startup in versions ≤ 3.0.2, fixed in 3.0.3.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-04",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "**1–256** (integer). Default is the CPU count.\n\nNote: setting `workers = 0` crashes on startup in versions ≤ 3.0.2 (fixed in 3.0.3), so use any value ≥ 1 or omit the field.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-04",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "1–256 (default: CPU count).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-04",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The allowed range for `server.workers` is **1 to 256**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-04",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The allowed range for `server.workers` is **1–256**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-04",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The allowed range for `server.workers` is **1–256**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-05",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "This is a known bug in all versions: SQLite relative paths are resolved from Orion’s **working directory** (`os.Getwd()`), not the config file’s directory.\n\n**Fix:** Use an absolute path for the SQLite DSN, for example:\n\n```toml\n[database]\ndriver = \"sqlite\"\ndsn = \"/absolute/path/to/file.db\"\n```",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-05",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "A known bug affects all versions: SQLite relative DSN paths are resolved from the process’s working directory (`os.Getwd()`), not the config file’s directory. Starting Orion elsewhere therefore makes it look for the database in the wrong location.\n\n**Fix:** Use an absolute path for `database.dsn`, such as `dsn = \"/path/to/file.db\"`. The documented fix for the path-resolution bug is still pending.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-05",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "Relative SQLite DSN paths are resolved from the **config file’s directory**, not the directory you start Orion from.\n\n**Fix:** use an absolute path:\n```toml\n[database]\ndriver = \"sqlite\"\ndsn = \"/path/to/file.db\"\n```\nOr adjust the relative path so it is correct from the config file’s directory.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-05",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "**Why:** This is a known bug — the SQLite DSN's relative path is resolved from the current working directory (`os.Getwd()`) rather than the config file's directory. So when you launch Orion from elsewhere, the relative path points to the wrong place. It affects all versions, and a fix is still pending.\n\n**Fix:** Use an absolute path in the `dsn`, e.g. `dsn = \"/var/lib/orion/data.db\"`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-05",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "This is a known bug (§3.2): the SQLite DSN's relative path is resolved using `os.Getwd()` (the working directory) instead of the config file's location, so the database isn't found when Orion is launched from elsewhere. It affects all versions, with a fix still pending.\n\n**Fix:** use an absolute path in the SQLite DSN, e.g. `dsn = \"/var/lib/orion/data.db\"`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-05",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "**Why:** Per §3.2, a SQLite DSN's relative path is resolved from the **config directory**, not your current working directory. So when you launch Orion from elsewhere, the relative path points somewhere other than where you expect the `.db` file to be.\n\n**Fix:** Use an absolute path in the DSN, e.g. `dsn = \"/var/lib/orion/data.db\"`. (Alternatively, keep the relative path but understand it's anchored to the config file's directory — so if you move the config via `--config`/`ORION_CONFIG`, the resolution point moves with it.)",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-05",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The bug is that relative SQLite paths resolve from the current working directory instead of the config file's directory. The spec says relative paths should resolve from the config dir, but Orion uses `os.Getwd()`, so starting it elsewhere makes the file \"not found.\" This is a known issue with no fix yet.\n\n**Fix:** Use an absolute path for the SQLite `dsn`, for example `dsn = \"/home/you/data/orion.db\"`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-05",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "Orion resolves relative SQLite paths from the current working directory, not the config file's directory. This is a known bug in all versions, and the fix is still pending. To work around it, set the SQLite DSN to an absolute path.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-05",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "Relative SQLite paths are resolved from the config file's directory, not your current working directory. Set `database.dsn` to an absolute path, such as `/home/you/data/orion.db`, so it resolves the same way from any location.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-06",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The boolean environment-variable parser is case-sensitive (a bug in versions ≤ 3.0.1), so `True` is not accepted. Use lowercase:\n\n```sh\nORION_SERVER_TLS=true\n```\n\nThis was fixed in version 3.0.2.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-06",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "Boolean environment variables are case-sensitive in versions ≤ 3.0.1, so `ORION_SERVER_TLS=True` is not recognized as true. Use lowercase:\n\n```sh\nORION_SERVER_TLS=true\n```\n\nThis bug was fixed in version 3.0.2.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-06",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document lists only `\"true\"`, `\"1\"`, and `\"yes\"` as true values; `\"True\"` is not listed. Use:\n\n```sh\nORION_SERVER_TLS=true\n```\n\nIf TLS is enabled, `tls_cert` and `tls_key` must also be set to files that exist on disk.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-06",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Because the boolean parser is case-sensitive — only lowercase values (`true`, `1`, `yes`) are accepted, so `True` doesn't register as true. This affects versions ≤ 3.0.1 and was fixed in 3.0.2.\n\nFix: use `ORION_SERVER_TLS=true`. Note also that if `tls=true`, you must set `tls_cert` and `tls_key` to paths that exist on disk, or validation will fail at startup.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-06",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "Because the boolean env-var parser is case-sensitive: only lowercase `true` (or `1`, `yes`) is accepted, so `True` doesn't enable TLS. This bug affects all versions ≤ 3.0.1 and was fixed in 3.0.2.\n\nFix: use `ORION_SERVER_TLS=true` (lowercase), or upgrade to 3.0.2+.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-06",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "Per §5, boolean env-var coercion accepts only `\"true\"`, `\"1\"`, `\"yes\"` (and `\"false\"`, `\"0\"`, `\"no\"`) — all lowercase. `ORION_SERVER_TLS=True` uses a capitalized form that isn't in the documented list, so it isn't coerced to true. Use `ORION_SERVER_TLS=true` (or `1`/`yes`).\n\nNote: the document does not state what happens to unrecognized boolean strings, so its exact handling of `True` is unspecified. Also remember that with `tls = true`, `tls_cert` and `tls_key` must be set and exist on disk (§4), or startup fails.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-06",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "Orion's boolean parser is case-sensitive, so `True` is not recognized as true. Use lowercase: `ORION_SERVER_TLS=true`. This bug affects versions 3.0.1 and earlier and was fixed in 3.0.2, so upgrading also resolves it.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-06",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The boolean parser is case-sensitive and only accepts lowercase `true`, so `ORION_SERVER_TLS=True` is not recognized. Use `ORION_SERVER_TLS=true` instead. This bug affects versions ≤ 3.0.1 and was fixed in 3.0.2.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-06",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document doesn't say what happens with `True`. Its boolean coercion rules list only `\"true\"`, `\"1\"`, and `\"yes\"` as true values (lowercase). Use `ORION_SERVER_TLS=true`, `1`, or `yes` instead. The document also doesn't say how an unrecognized value is handled, so it doesn't confirm that `True` was the cause.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-07",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "JSON configs from Orion 2.x are not automatically migrated. Run:\n\n```sh\norion migrate-config\n```\n\nThis converts them to the current TOML format.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-07",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The document does not explain how to convert an Orion 2.x JSON config. It only states that the current Orion 3.0.0 format is TOML.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-07",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not provide instructions for converting an Orion 2.x JSON config. It only states that Orion 3.0.0 uses **TOML**, with the default config location `~/.config/orion/config.toml`.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-07",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Run `orion migrate-config`.\n\nOrion switched from JSON (v2.x) to TOML in v3.0, and v2.x JSON configs are **not** migrated automatically — you must run that command to convert them.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-07",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "The document does not address this. It covers only the current TOML format (v3.0.0) and contains no information about a 2.x JSON config format or any migration/conversion procedure.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-07",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document doesn't cover this. It describes only the current TOML format (v3.0.0) and contains no information about Orion 2.x JSON configs or any migration/conversion procedure.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-07",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "Run `orion migrate-config` to convert it. JSON configs from v2.x are not migrated automatically, and the current format is TOML (adopted in v3.0).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-07",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not contain this information. It covers only the current TOML config format (Version 3.0.0) and says nothing about Orion 2.x or JSON configs.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-07",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not contain that information. It describes only the current TOML format (Version 3.0.0) and says nothing about Orion 2.x or JSON configs.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-08",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "SQLite can have write-contention issues above roughly **50 concurrent writes per second**. Use **PostgreSQL or MySQL** instead, especially for production deployments with multiple workers.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-08",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The document does not specify a SQLite write-load threshold or recommend a replacement. It only lists `postgres` and `mysql` as alternative database drivers.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-08",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not specify a write-load threshold at which SQLite becomes a problem or recommend a replacement. It only lists `sqlite`, `postgres`, and `mysql` as available database drivers.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-08",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Above roughly **50 concurrent writes per second**, SQLite develops write contention issues. For production deployments with multiple workers, the document recommends using **Postgres or MySQL** instead.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-08",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "The document does not contain this information. It lists `sqlite` as one of three supported drivers (with `postgres` and `mysql` as alternatives) and notes a known bug about relative-path resolution, but it says nothing about write-load thresholds or performance limits for SQLite.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-08",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document does not address this. It only lists `sqlite` as one of the three supported `[database]` driver values (`\"sqlite\" | \"postgres\" | \"mysql\"`) with its DSN format, and gives no guidance on write-load limits or when to switch drivers.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-08",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "SQLite has write contention issues above about **50 concurrent writes per second**. For production deployments with multiple workers, use **Postgres or MySQL**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-08",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not say at what write load SQLite becomes a problem. It only lists `postgres` and `mysql` as alternative `database.driver` options, without recommending either for any particular load.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-08",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not say at what write load SQLite becomes a problem. It only lists `sqlite`, `postgres`, and `mysql` as valid database drivers and gives no guidance on choosing between them.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-09",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "No. Orion collects all validation errors and prints them together; it does not stop at the first error.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-09",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The document does not specify whether Orion reports only the first error or all errors. It only states that validation occurs on startup and an invalid config causes an immediate exit with an error message.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-09",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not specify whether Orion reports only the first error or all errors when multiple fields are invalid.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-09",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "No. Per §4 [NOTE], all validation errors are collected and printed together — Orion does not stop at the first error.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-09",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "The document does not say. Section 4 states that Orion validates config on startup and that an invalid config causes \"immediate exit with error message,\" but it does not specify whether one or all invalid fields are reported.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-09",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document doesn't say. It only states that Orion validates config on startup and that an invalid config causes \"immediate exit with error message\" — it never specifies whether one or multiple validation errors are reported.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-09",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "No. Orion collects all validation errors and prints them together; it does not stop at the first error.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-09",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not say. It states only that Orion validates the config on startup and exits immediately with an error message if the config is invalid. It does not specify whether all invalid fields are reported or only the first.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-09",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document doesn't say. It states only that invalid config causes an \"immediate exit with error message,\" without specifying whether all errors are listed or just the first.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-10",
+      "location": "UNVERIFIED",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "Unverified. The document states that only standalone Redis has been tested and lists Redis cluster support as unverified.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-10",
+      "location": "UNVERIFIED",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The document does not say. It only documents a single Redis connection via `[cache.redis]` (`host`, `port`, `password`, `db`) and does not mention Redis cluster support.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-10",
+      "location": "UNVERIFIED",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not mention Redis cluster support. It only documents a single Redis connection using `host` and `port`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-10",
+      "location": "UNVERIFIED",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Not confirmed. The document lists Redis cluster support only under an unverified `[?]` block, which notes that \"only standalone Redis tested\" — so there is no authoritative statement either way.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-10",
+      "location": "UNVERIFIED",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "No — the document doesn't indicate cluster support. The `[cache]` section only offers `driver = \"memory\"` or `\"redis\"`, and the `[cache.redis]` block accepts a single `host`, `port`, `password`, and `db`. There is no cluster/sentinel option or multi-node configuration described.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-10",
+      "location": "UNVERIFIED",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document doesn't say. It only lists `driver = \"memory\" | \"redis\"` for `[cache]`, with a `[cache.redis]` section containing single-instance settings (`host`, `port`, `password`, `db`). There is no mention of cluster mode or multiple nodes, so Redis cluster support is neither confirmed nor explicitly ruled out.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-10",
+      "location": "UNVERIFIED",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The document doesn't confirm it. Redis cluster support is marked unverified (`[?]`), and only standalone Redis has been tested.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-10",
+      "location": "UNVERIFIED",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not say whether Orion supports Redis cluster. It only shows a single-instance Redis configuration (`cache.driver = \"redis\"` with `host`, `port`, `password`, and `db`).",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/configuration.md",
+      "id": "cfg-10",
+      "location": "UNVERIFIED",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not say. It describes only a single Redis host, port, password, and database index under `[cache.redis]`, with no mention of cluster support.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-01",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The magic bytes are **`56 4F 58 46`**, which are the ASCII characters **`VOXF`**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-01",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The magic bytes are `56 4F 58 46`, which spell `VOXF` in ASCII.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-01",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The magic bytes are `56 4F 58 46`, which spell **`VOXF`** in ASCII.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-01",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "The magic bytes are `56 4F 58 46`, which is ASCII `VOXF`. They occupy the first 4 bytes of the 32-byte header.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-01",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "`56 4F 58 46` — ASCII `VOXF`, stored at header offset 0.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-01",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "`56 4F 58 46` — ASCII `VOXF`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-01",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The magic bytes are `56 4F 58 46` (ASCII: `VOXF`).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-01",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The magic bytes are `56 4F 58 46` (ASCII: `VOXF`).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-01",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The magic bytes are `56 4F 58 46` (ASCII `VOXF`).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-02",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The VOXF header is **32 bytes** and is always uncompressed.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-02",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The VOXF header is **32 bytes** and is always uncompressed.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-02",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The VOXF header is **32 bytes** and is always uncompressed.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-02",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "The VOXF header is **32 bytes** (always uncompressed, always first in the file).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-02",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "The VOXF header is **32 bytes** (always uncompressed, always first in the file).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-02",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The VOXF header is **32 bytes**, always uncompressed, and always the first thing in the file.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-02",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The VOXF header is 32 bytes.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-02",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The VOXF header is **32 bytes**, and it is always uncompressed.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-02",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The VOXF header is **32 bytes**, always uncompressed.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-03",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The **GEOM** chunk (voxel geometry data) is required. All other chunk types are optional.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-03",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The `GEOM` chunk (Voxel geometry data) is required. All other known chunk types are optional.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-03",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The **GEOM** chunk is required. All other chunk types are optional.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-03",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "The **GEOM** chunk (`0x47454F4D`, voxel geometry data) is the only required chunk type; META, PALT, ANIM, and THUM are all optional.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-03",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "**GEOM** (`0x47454F4D`) — the voxel geometry chunk. Per §4.1, \"Only `GEOM` is required. All others are optional\" (META, PALT, ANIM, THUM).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-03",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "**GEOM** (`0x47454F4D`) — the voxel geometry chunk. Per §4.1, \"Only `GEOM` is required. All others are optional.\"",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-03",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "GEOM (type ID `0x47454F4D`, ASCII \"GEOM\") is the only required chunk type.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-03",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The required chunk type is **GEOM** (voxel geometry data, type ID `0x47454F4D`). All other chunk types are optional.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-03",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The required chunk type is **GEOM** (`0x47454F4D`), the voxel geometry data. All other chunk types are optional.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-04",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "`voxel_data` is laid out in row-major order: **X iterates fastest, then Y, then Z**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-04",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "`voxel_data` is in **row-major order**: **X iterates fastest, then Y, then Z** (Z slowest).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-04",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "VOXF `voxel_data` is in **row-major order**: **X iterates fastest, then Y, then Z**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-04",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Row-major order, with X iterating fastest, then Y, then Z. Each voxel is 4 bytes (RGBA), so total size is width × height × depth × 4 — unless the `has_palette` flag is set, in which case each voxel is 1 byte (palette index) instead of 4.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-04",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "Per the GEOM chunk spec, `voxel_data` is in **row-major order with X iterating fastest, then Y, then Z**. Each voxel occupies 4 bytes (`u8 r, u8 g, u8 b, u8 a`), where alpha = 0 means an empty voxel, and the total size is `width × height × depth × 4` bytes.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-04",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "Per §5, `voxel_data` is in **row-major order: X iterates fastest, then Y, then Z**. Each voxel is 4 bytes (`u8 r, g, b, a`), with alpha = 0 meaning an empty voxel. Total size is `width × height × depth × 4` bytes.\n\n(Note: §7 adds that when the `has_palette` flag is set, each voxel is instead a 1-byte palette index — the document doesn't explicitly restate the axis ordering for that case.)",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-04",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "Row-major order, with X iterating fastest, then Y, then Z.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-04",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "Voxel data is row-major with X iterating fastest, then Y, then Z. Each voxel is 4 bytes (r, g, b, a), and alpha=0 means empty.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-04",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "In row-major order: X varies fastest, then Y, then Z.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-05",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "This matches the documented **v1.0 dimension bug**. Some v1.0 writers stored `dimension - 1`, while others stored `dimension`, causing an extra empty row, column, or layer on the positive axis edge.\n\nCheck the header’s `spec_version`: **if it is `0x0100`, add 1 to each dimension before allocating the grid**. The bug affects files written only by v1.0 tools.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-05",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "This is a known off-by-one bug affecting files written by **v1.0 tools**. The v1.0 specification was ambiguous: some writers stored `dimension - 1`, while others stored `dimension`, producing an extra empty row, column, or layer on the positive edge.\n\nCheck the header’s `spec_version`. If it is **`0x0100`**, add 1 to each of width, height, and depth before allocating the grid. Files using the current `0x0102` version are not affected by this bug.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-05",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not contain the answer. It defines GEOM dimensions and voxel ordering, but provides no explanation for an extra empty row, column, or layer on the positive edge.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-05",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "This is the known off-by-one bug in **v1.0 writers** (§5 `[BUG]`).\n\n- **Symptom:** parsed grid has one extra empty row/column/layer on the positive axis edge.\n- **Cause:** the v1.0 spec was ambiguous — some writers stored `dimension - 1`, others stored `dimension`.\n- **Affected:** only files written by v1.0 tools.\n- **Fix:** read `spec_version` from the header (offset 4). If it is `0x0100`, add 1 to width, height, and depth before allocating the grid.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-05",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "This is the known v1.0 writer bug (§5). The v1.0 spec was ambiguous about whether `width`/`height`/`depth` stored `dimension` or `dimension - 1`, so some v1.0 tools wrote the latter — your parser then allocates a grid one cell short on the positive X/Y/Z edge, showing up as an extra empty row/column/layer.\n\nFix: read `spec_version` from header offset 4. If it's `0x0100`, add 1 to each of the three dimensions before allocating the grid. Files from later versions (e.g. current `0x0102`) need no adjustment.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-05",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document doesn't address this. It contains only `[SPEC]` sections (and no `[BUG]` or `[NOTE]` blocks), and nothing describes an off-by-one or extra empty row/column/layer symptom — so I can't explain it from this source.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-05",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "This is a known v1.0 writer bug. The spec was ambiguous, so some v1.0 writers stored `dimension - 1` in the GEOM width/height/depth fields and others stored `dimension`. Only files written by v1.0 tools are affected.\n\nTo handle it, check `spec_version` in the header. If it is `0x0100`, the document says to add 1 to each dimension before allocating the grid.\n\nThe document's symptom and fix don't clearly line up. Adding 1 would seem to enlarge the grid, which is the opposite of removing an extra row. Verify the fix against a known file before relying on it.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-05",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "This is the known v1.0 off-by-one bug. Some v1.0 writers stored `dimension - 1` instead of `dimension`, which produces an extra empty row, column, or layer on the positive edge. Only files written by v1.0 tools are affected.\n\nTo check, read `spec_version` in the header. If it is `0x0100`, the document says to add 1 to each dimension before allocating the grid.\n\nThe document's fix direction looks inconsistent with the symptom, since adding 1 would seem to enlarge the grid further. Verify the stored values against the file before relying on that step.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-05",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not explain this behavior. It defines the GEOM dimensions (`width`, `height`, `depth`) and the voxel layout (X fastest, then Y, then Z, 4 bytes per voxel), but it says nothing about extra empty edge rows, columns, or layers.\n\nTwo details may be worth checking, though the document doesn't connect them to your symptom. The total voxel data size is `width × height × depth × 4` bytes. Section 7 says that when `has_palette` is set, voxels use a 1-byte palette index instead of 4-byte RGBA, which the size formula doesn't reflect.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-06",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The v1.1 reference parser (versions 1.1.0–1.1.3) ignored the PALT chunk because it did not implement palette mode. This was a parser bug, not a format issue; it was fixed in version 1.1.4.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-06",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The v1.1 reference parser (versions **1.1.0–1.1.3**) ignores PALT chunks because it does not implement palette mode. This is a **parser bug, not a format bug**; it was fixed in version **1.1.4**.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-06",
+      "location": "BUG",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not explain why colors become specifically **white**. It only states that header flag bit 2 (`has_palette`) switches GEOM data to **1-byte palette indices** instead of 4-byte RGBA. A mismatch between that flag and the actual GEOM layout could cause misreading, but no default-white behavior is specified.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-06",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Because of a parser bug, not a format problem: the v1.1 reference parser (versions 1.1.0–1.1.3) never implemented palette mode, so it ignored the PALT chunk and rendered everything white. Fixed in 1.1.4 — update to ≥1.1.4 or implement the palette lookup yourself.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-06",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "Because the v1.1 reference parser never implemented palette mode — it ignores the PALT chunk, so indexed voxels aren't looked up and render white. This is a parser bug, not a format issue. It affects reference parser versions 1.1.0–1.1.3 and was fixed in 1.1.4 (or implement the palette lookup yourself).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-06",
+      "location": "BUG",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document does not explain this. It contains no `[BUG]` or other statement about colors rendering white.\n\nThe only related facts are in §7 (\"GEOM voxel data uses 1-byte palette index instead of 4-byte RGBA when `has_palette` flag is set\") and §5 (which specifies 4-byte RGBA voxels), but the document never states a cause for the white-rendering symptom.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-06",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The v1.1 reference parser did not implement palette mode, so it ignores the PALT chunk. This is a parser bug, not a format problem. It affects reference parser versions 1.1.0 to 1.1.3 and was fixed in 1.1.4. Updating to 1.1.4 or later, or implementing palette lookup in a custom parser, fixes it.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-06",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The reference parser versions 1.1.0 through 1.1.3 did not implement palette mode, so they ignored the PALT chunk. This is a parser bug, not a format problem. It is fixed in reference parser 1.1.4 and later, or you can implement palette lookup in a custom parser.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-06",
+      "location": "BUG",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not say why colors render as white. It states that when `has_palette` is set, GEOM voxels use a 1-byte palette index instead of 4-byte RGBA, but it does not describe a rendering issue or a fix.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-07",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "Each voxel takes **1 byte**, storing a palette index instead of 4-byte RGBA.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-07",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "Each voxel takes **1 byte** containing a palette index, instead of 4 bytes of RGBA data.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-07",
+      "location": "SPEC",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "Each voxel takes **1 byte**, storing a palette index instead of the usual 4-byte RGBA value.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-07",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "One byte — a palette index instead of the usual 4-byte RGBA value (index 0 always means empty/transparent). Note this comes from a `[NOTE]` block rather than a `[SPEC]` block.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-07",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "**1 byte** — a palette index, instead of the usual 4-byte RGBA value (per §7).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-07",
+      "location": "SPEC",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "**1 byte** per voxel (a palette index), instead of the usual 4-byte RGBA value.\n\nNote: this conflicts with §5, which states voxel_data size is always `width × height × depth × 4`.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-07",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "1 byte (a palette index, instead of the 4-byte RGBA).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-07",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "When the `has_palette` flag is set, each voxel takes **1 byte** (a palette index) instead of 4 bytes of RGBA.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-07",
+      "location": "SPEC",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "**1 byte.** When the `has_palette` flag is set, each GEOM voxel uses a 1-byte palette index instead of the 4-byte RGBA value (§7).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-08",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "When `streaming_mode` (header flags bit 3) is set, the parser should handle a missing EOF marker gracefully rather than rejecting the file, since a real-time/live-capture file may be incomplete.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-08",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The document does not specify this. It only states that `streaming_mode` means the file **may be incomplete for live capture**; it gives no explicit EOF-marker handling rule.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-08",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not specify explicit parser behavior for a missing EOF marker. It only states that `streaming_mode` means the file may be incomplete for live capture.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-08",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "Per the document's `[NOTE]` on §3.1: `streaming_mode` (header flags bit 3) indicates the file was written in real time and may lack a valid EOF marker — parsers should handle a missing EOF marker **gracefully** when that flag is set (i.e., not treat it as an error).\n\nCaveat: this guidance appears only in a `[NOTE]` block, not a `[SPEC]` block, so it is context rather than an authoritative requirement; the spec does not define exactly what \"gracefully\" means (e.g., no specified fallback validation of chunk data).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-08",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "The document does not state this. It only defines `streaming_mode` as header flag bit 3, meaning \"file may be incomplete (for live capture),\" and separately specifies that the EOF marker (`0x00 0x00 0x00 0x00`) is always last in the layout — but it gives no rule for how a parser should handle a missing EOF marker under streaming_mode.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-08",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document does not state this. It only defines `streaming_mode` as header flag bit 3, meaning \"file may be incomplete (for live capture),\" and separately specifies that the EOF marker (`0x00 0x00 0x00 0x00`) is always last in the layout. No rule is given for how parsers should handle a missing EOF marker under streaming mode.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-08",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "Parsers should handle the missing EOF marker gracefully when `streaming_mode` (bit 3 of the header flags) is set, because the file may have been written in real time and may not have a valid EOF marker.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-08",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not say how a parser should handle a missing EOF marker when streaming mode is set. It only states that streaming mode means the file \"may be incomplete (for live capture)\" and that the EOF marker must always be last.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-08",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not say how a parser should handle a missing EOF marker when streaming mode is set. It only states that `streaming_mode` (flag bit 3) means the file may be incomplete, for live capture.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-09",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "VOXF uses a chunk-based layout to support **real-time voxel streaming and partial reads**. A loader can skip directly to the geometry chunk without reading metadata or other chunks.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-09",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The document does not explicitly explain why. It only implies that the layout supports optional chunks, flexible chunk ordering, and optional zlib compression per chunk.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-09",
+      "location": "NOTE",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not explain why VOXF uses a chunk-based layout.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-09",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "According to the `[NOTE]` in §1, VOXF was designed for **real-time voxel streaming**, and the chunk-based layout enables **partial reads** — a loader can jump straight to the geometry chunk without reading the material or metadata chunks. The doc notes this is intentional and should be preserved in any writer implementation.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-09",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "The document does not state a reason for the chunk-based layout. It only describes the structure — a 32-byte header, variable-length chunks that \"may appear in any order\" (except header first, EOF marker last), per-chunk optional zlib compression, and a recommended write order (`META`, `PALT`, `GEOM`, `ANIM`, `THUM`) so parsers that stop after GEOM still have metadata — but no explanation of why this design was chosen.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-09",
+      "location": "NOTE",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document does not explain this. It specifies *what* the chunk-based layout is (header, variable-length chunks in any order except header first and EOF marker last, per-chunk optional zlib compression), but gives no rationale for choosing that design. The only stated rationale in the document concerns the recommended ordering of optional chunks — `META`, `PALT`, `GEOM`, `ANIM`, `THUM` — so that parsers which stop after GEOM will still have read metadata.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-09",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "VOXF uses a chunk-based layout so that it can support partial reads for real-time voxel streaming. A loader can skip directly to the geometry chunk without reading the material or metadata chunks.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-09",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not state why VOXF uses a chunk-based layout. It describes the structure, with typed chunks that have length fields and where only GEOM is required, but it gives no explicit rationale.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-09",
+      "location": "NOTE",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not say why VOXF uses a chunk-based layout. It describes the chunk structure and the chunk types, but gives no rationale for choosing it.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-10",
+      "location": "UNVERIFIED",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "full",
+      "answer": "The spec does not define duplicate META key behavior. The document only notes that parsers likely take the **last value**, but this is unverified (`[?]`).",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-10",
+      "location": "UNVERIFIED",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_bug",
+      "answer": "The document does not specify how a parser should handle duplicate META keys.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-10",
+      "location": "UNVERIFIED",
+      "model": "mistralai/mistral-5-nano",
+      "condition": "spec_only",
+      "answer": "The document does not specify how a VOXF parser should handle duplicate META keys.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-10",
+      "location": "UNVERIFIED",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "full",
+      "answer": "The document doesn't give an authoritative answer — this is listed under a `[?]` (unverified) block for the META chunk: duplicate-key behavior is **not specified** in the format spec. The only guidance offered is an assumption that \"parsers likely take last value,\" which is explicitly unverified rather than normative.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-10",
+      "location": "UNVERIFIED",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_bug",
+      "answer": "The document does not address duplicate META keys. Section 6 describes the META chunk format (entry count, key/value length-prefixed entries, reserved keys like \"title\", \"author\", \"license\", \"app\") but specifies no behavior for duplicate keys.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-10",
+      "location": "UNVERIFIED",
+      "model": "qwen/qwen4-35b-a3b",
+      "condition": "spec_only",
+      "answer": "The document does not address this. Section 6 (META CHUNK) specifies the entry format, length limits, and reserved keys (\"title\", \"author\", \"license\", \"app\"), but says nothing about duplicate keys or how a parser should resolve them.",
+      "verdict": "incorrect"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-10",
+      "location": "UNVERIFIED",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "full",
+      "answer": "The document doesn't specify this. The spec is silent on duplicate META keys. It is unverified, but parsers will likely take the last value.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-10",
+      "location": "UNVERIFIED",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_bug",
+      "answer": "The document does not specify how a parser should handle duplicate META keys.",
+      "verdict": "correct"
+    },
+    {
+      "doc": "docs/examples/file-format.md",
+      "id": "vox-10",
+      "location": "UNVERIFIED",
+      "model": "anthropic/claude-haiku-5.5",
+      "condition": "spec_only",
+      "answer": "The document does not say how a parser should handle duplicate META keys.",
+      "verdict": "incorrect"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "description": "Questions for the HADS answer-quality benchmark. 'location' is the block type that holds the answer in the source document. Written after reading each document in full, before any model was run. Two labels were corrected after the first run, on inspection of the document: cfg-02 SPEC->NOTE (the default is stated only in a NOTE; the SPEC block shows the value without marking it as default) and vox-07 NOTE->SPEC (the PALT SPEC block also states the 1-byte layout).",
+  "documents": [
+    {
+      "path": "docs/examples/api-reference.md",
+      "questions": [
+        {
+          "id": "api-01",
+          "location": "SPEC",
+          "q": "What is the base URL of the Zephyr v2 API?",
+          "ref": "https://api.zephyr.example/v2"
+        },
+        {
+          "id": "api-02",
+          "location": "SPEC",
+          "q": "How long is a Zephyr access token valid?",
+          "ref": "3600 seconds (one hour)"
+        },
+        {
+          "id": "api-03",
+          "location": "SPEC",
+          "q": "What is the Zephyr API rate limit and what status code is returned when it is exceeded?",
+          "ref": "1000 requests per minute per API key; 429 Too Many Requests"
+        },
+        {
+          "id": "api-04",
+          "location": "SPEC",
+          "q": "What is the maximum value of the limit parameter on GET /items?",
+          "ref": "100"
+        },
+        {
+          "id": "api-05",
+          "location": "BUG",
+          "q": "My Zephyr refresh request timed out and retrying it returns invalid_grant. What should I do?",
+          "ref": "The refresh token was consumed before the response was delivered; on timeout, re-authenticate with credentials instead of retrying the refresh."
+        },
+        {
+          "id": "api-06",
+          "location": "BUG",
+          "q": "Why might a Zephyr item.updated webhook be delivered twice, and how should a client handle it?",
+          "ref": "Changing the name field in a PATCH triggers two internal write paths (versions 2.0.0-2.3.0); deduplicate on the event_id field."
+        },
+        {
+          "id": "api-07",
+          "location": "NOTE",
+          "q": "Is the Zephyr rate limit counted per IP address or per API key, and is the window fixed or rolling?",
+          "ref": "Per API key (servers sharing a key share the budget); rolling 60-second window."
+        },
+        {
+          "id": "api-08",
+          "location": "NOTE",
+          "q": "Can the metadata field of a Zephyr item contain nested objects?",
+          "ref": "No; values may be string, number or boolean, nested objects are rejected with 400 (max size 4KB)."
+        },
+        {
+          "id": "api-09",
+          "location": "NOTE",
+          "q": "Where can I get the public key to verify Zephyr token signatures?",
+          "ref": "GET /auth/jwks (tokens are RS256-signed JWTs)."
+        },
+        {
+          "id": "api-10",
+          "location": "UNVERIFIED",
+          "q": "Does Zephyr v2 support cursor-based pagination?",
+          "ref": "No; it is only referenced in the v3 roadmap, v2 uses offset pagination."
+        }
+      ]
+    },
+    {
+      "path": "docs/examples/configuration.md",
+      "questions": [
+        {
+          "id": "cfg-01",
+          "location": "SPEC",
+          "q": "What is the precedence order of Orion configuration sources?",
+          "ref": "CLI flag, then environment variable, then config file, then defaults."
+        },
+        {
+          "id": "cfg-02",
+          "location": "NOTE",
+          "q": "What is the default Orion database driver?",
+          "ref": "sqlite"
+        },
+        {
+          "id": "cfg-03",
+          "location": "SPEC",
+          "q": "What environment variable overrides the Orion logging level?",
+          "ref": "ORION_LOGGING_LEVEL"
+        },
+        {
+          "id": "cfg-04",
+          "location": "SPEC",
+          "q": "What is the allowed range for server.workers in Orion?",
+          "ref": "1 to 256"
+        },
+        {
+          "id": "cfg-05",
+          "location": "BUG",
+          "q": "Orion cannot find my SQLite database when I start it from a different directory. Why, and what is the fix?",
+          "ref": "Relative SQLite paths resolve from the working directory instead of the config dir (known bug in all versions); use an absolute path."
+        },
+        {
+          "id": "cfg-06",
+          "location": "BUG",
+          "q": "I set ORION_SERVER_TLS=True but TLS is not enabled. Why?",
+          "ref": "The boolean parser is case-sensitive in versions up to 3.0.1; use lowercase true (fixed in 3.0.2)."
+        },
+        {
+          "id": "cfg-07",
+          "location": "NOTE",
+          "q": "How do I convert an Orion 2.x JSON config to the current format?",
+          "ref": "Run orion migrate-config (v3 uses TOML; JSON configs are not migrated automatically)."
+        },
+        {
+          "id": "cfg-08",
+          "location": "NOTE",
+          "q": "Above roughly what write load does SQLite become a problem for Orion, and what should be used instead?",
+          "ref": "About 50 concurrent writes per second; use Postgres or MySQL for production with multiple workers."
+        },
+        {
+          "id": "cfg-09",
+          "location": "NOTE",
+          "q": "When an Orion config has several invalid fields, does it report only the first error?",
+          "ref": "No; all validation errors are collected and printed together."
+        },
+        {
+          "id": "cfg-10",
+          "location": "UNVERIFIED",
+          "q": "Does Orion support Redis cluster for its cache?",
+          "ref": "Not confirmed; only standalone Redis has been tested."
+        }
+      ]
+    },
+    {
+      "path": "docs/examples/file-format.md",
+      "questions": [
+        {
+          "id": "vox-01",
+          "location": "SPEC",
+          "q": "What are the magic bytes at the start of a VOXF file?",
+          "ref": "56 4F 58 46 (ASCII VOXF)"
+        },
+        {
+          "id": "vox-02",
+          "location": "SPEC",
+          "q": "How large is the VOXF header?",
+          "ref": "32 bytes"
+        },
+        {
+          "id": "vox-03",
+          "location": "SPEC",
+          "q": "Which VOXF chunk type is required?",
+          "ref": "GEOM"
+        },
+        {
+          "id": "vox-04",
+          "location": "SPEC",
+          "q": "In what order is VOXF GEOM voxel_data laid out?",
+          "ref": "Row-major: X fastest, then Y, then Z."
+        },
+        {
+          "id": "vox-05",
+          "location": "BUG",
+          "q": "My VOXF parser shows an extra empty row/column/layer on the positive edge for some files. What is going on?",
+          "ref": "Files written by v1.0 tools may store dimension minus one; if spec_version is 0x0100, add 1 to each dimension."
+        },
+        {
+          "id": "vox-06",
+          "location": "BUG",
+          "q": "Colors render as white when a PALT chunk is present. Why?",
+          "ref": "The v1.1 reference parser (1.1.0-1.1.3) did not implement palette mode; update to 1.1.4 or implement palette lookup."
+        },
+        {
+          "id": "vox-07",
+          "location": "SPEC",
+          "q": "When the has_palette flag is set, how many bytes does each voxel take in GEOM voxel_data?",
+          "ref": "1 byte (a palette index) instead of 4 bytes RGBA; index 0 is transparent."
+        },
+        {
+          "id": "vox-08",
+          "location": "NOTE",
+          "q": "How should a VOXF parser treat a missing EOF marker when streaming_mode is set?",
+          "ref": "Handle it gracefully; in streaming mode the file may be incomplete and lack a valid EOF marker."
+        },
+        {
+          "id": "vox-09",
+          "location": "NOTE",
+          "q": "Why does VOXF use a chunk-based layout?",
+          "ref": "For real-time voxel streaming: loaders can skip directly to the geometry chunk without reading other chunks."
+        },
+        {
+          "id": "vox-10",
+          "location": "UNVERIFIED",
+          "q": "How should a VOXF parser handle duplicate META keys?",
+          "ref": "The spec is silent; parsers likely take the last value (unverified)."
+        }
+      ]
+    }
+  ]
+}

@@ -137,28 +137,15 @@ Real-world measurements of HADS applied to production codebases:
 
 ---
 
-## Why it matters at scale
+## What it saves
 
-A Fermi estimate of what HADS adoption would mean globally:
+Savings scale linearly: **tokens saved/day = reads per day × document size × reduction**. The reduction is the only measured part: 7.91–36.68%, mean 24.34%, on the current example corpus.
 
-**Assumptions:**
-- ~1 billion AI queries/day touching technical docs (50M developers × 10 queries/day + enterprise agents, CI/CD pipelines, support bots)
-- HADS reduces tokens read per query by 7.91–36.68% across the current example corpus — 24.34% average SPEC-only reduction, with the best current measured example at 36.68%
-- Energy cost: ~0.003 Wh per 1,000 tokens (GPT-4 class inference)
-- Time saved: ~1 min/query from more precise first answers and fewer follow-ups
+Example: a 10-developer team whose agents read a 5,000-token doc 50 times per developer per day saves about 0.6M tokens/day, roughly $670/year at an illustrative $3 per million input tokens.
 
-**Annual savings at full adoption (conservative estimate):**
+The money is modest. The real benefit is context budget: in long agent sessions every token of documentation competes with code and conversation for the same window. See the [Polymarket case study](case-studies/polymarket-bot.md) (48% of context was version history).
 
-| Metric | Value |
-|--------|-------|
-| Tokens saved/day | 1.22 trillion |
-| Electricity saved/year | **~1.33 GWh** |
-| Developer time saved/year | **~6 billion hours** |
-| Economic value (@ $50/hr) | **~$300 billion/year** |
-
-At 10% adoption these numbers drop proportionally — still ~$30B/year in recovered productivity.
-
-*These are Fermi estimates, not projections. The 24.34% average reduction is measured on the current benchmark corpus; query volume and time savings are estimated. The point: structuring documentation for AI consumption is economically material at scale, even at conservative assumptions.*
+Savings only happen when the tool actually extracts the selected blocks; a model handed the whole file still reads every token. Limits and assumptions: [paper, Section 4](paper.md#4-cost-model-and-limits-of-the-estimate).
 
 ---
 

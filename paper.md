@@ -6,7 +6,7 @@
 
 ## Abstract
 
-We introduce HADS (Human-AI Document Standard), a lightweight Markdown convention designed to reduce token consumption when language models query structured documents. HADS defines four semantic block types — `[SPEC]`, `[NOTE]`, `[BUG]`, and `[?]` — and an AI manifest at the document head that enables targeted reading rather than full-document ingestion. In the current example corpus, SPEC-only extraction reduces per-query token load by 7.91–36.68%, averaging 24.34%, without any duplication of content for human readers. A production deployment on a Python trading bot confirms a 48% reduction in context load per development session. The standard is accessible to small models (7B parameters) without chain-of-thought reasoning about document structure. A back-of-envelope analysis suggests that at scale, HADS-formatted documentation could save on the order of 1.22 trillion tokens per day globally. The reference implementation, specification, and benchmark suite are available at https://github.com/catcam/hads.
+We introduce HADS (Human-AI Document Standard), a lightweight Markdown convention designed to reduce token consumption when language models query structured documents. HADS defines four semantic block types — `[SPEC]`, `[NOTE]`, `[BUG]`, and `[?]` — and an AI manifest at the document head that enables targeted reading rather than full-document ingestion. In the current example corpus, SPEC-only extraction reduces per-query token load by 7.91–36.68%, averaging 24.34%, without any duplication of content for human readers. A production deployment on a Python trading bot confirms a 48% reduction in context load per development session. The standard is accessible to small models (7B parameters) without chain-of-thought reasoning about document structure. Savings scale linearly with read volume; for a single team the monetary saving is modest, and the main practical benefit is context-window budget in long agent sessions (Section 4). The reference implementation, specification, and benchmark suite are available at https://github.com/catcam/hads.
 
 ---
 
@@ -97,21 +97,28 @@ HADS uses standard Markdown formatting. The document renders identically in any 
 
 ---
 
-## 4. Back-of-Envelope Impact Analysis
+## 4. Cost Model and Limits of the Estimate
 
-**Query volume:** AI-assisted development tools collectively handle on the order of 1 billion document queries per day globally as of 2025.
-
-**Document size:** Median queried document ~5,000 tokens.
-
-**Reduction factor:** 24.34% average SPEC-only reduction on the current example corpus (range: 7.91% to 36.68%).
+Token savings from HADS scale linearly with use:
 
 ```
-Baseline:  1B queries/day × 5,000 tokens = 5.0T tokens/day
-HADS:      1B queries/day × 3,783 tokens = 3.78T tokens/day
-Savings:   1.22T tokens/day
+tokens saved per day = Q × D × r
 ```
 
-At $0.30/M tokens average inference cost: ~$133M/year at full adoption. At 10% adoption and the measured 24.34% average reduction: still ~0.12T tokens/day saved. The marginal cost of adoption — authoring time for annotations — is negligible relative to this.
+Q is the number of document reads per day, D the average document size in tokens, and r the reduction from selective reading. Only r is measured in this paper (Section 3.1: 7.91–36.68%, mean 24.34%, on a four-document example corpus). Q and D depend on the deployment.
+
+**Worked example (illustrative).** A team of 10 developers whose coding agents read a 5,000-token project document 50 times per developer per day: Q = 500, D = 5,000, r = 0.2434, so about 0.61M tokens are saved per day. At an illustrative input price of $3 per million tokens, that is roughly $1.80 per day, or about $670 per year.
+
+The monetary saving for a single team is modest. The larger practical benefit is context budget: in long agent sessions, every token of documentation competes with code, tool output and conversation for the same context window. The production case study (48% of a 705-line `CLAUDE.md` was version history loaded on every session) is an example of this, not of cost.
+
+**Limits.**
+
+- r is measured on four example documents written alongside the standard. Real documentation may be tagged differently and yield smaller or larger reductions.
+- Savings require that the reading tool extracts the selected blocks before they reach the model. A model given the whole file processes, and is billed for, every token, whatever the manifest says.
+- Prompt caching already lowers the cost of reading the same document repeatedly, which reduces the monetary saving further. It does not reduce context use.
+- This paper does not measure whether answer quality changes when the model reads only SPEC blocks.
+
+An earlier version of this section multiplied r by an assumed global query volume (one billion document queries per day) to arrive at 1.22 trillion tokens per day. That figure rested entirely on unmeasured assumptions and has been withdrawn.
 
 ---
 

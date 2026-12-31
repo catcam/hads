@@ -185,7 +185,7 @@ Specification, examples, and contribution guidelines: https://github.com/catcam/
 
 Full documentation and wiki: https://catcam.github.io/hads/
 
-DOI: https://doi.org/10.5281/zenodo.19288202
+DOI (all versions, resolves to the latest): https://doi.org/10.5281/zenodo.19019718
 
 ---
 

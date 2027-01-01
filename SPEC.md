@@ -229,7 +229,7 @@ A HADS document is valid if:
 5. No block contains another block tag inside it (no nesting)
 6. `[BUG]` blocks contain at minimum: symptom and fix
 
-A validator script is provided at `validator/validate.py`.
+A validator script is provided at `validate.py`.
 
 **[SPEC] Validator exit codes**
 ```

@@ -84,7 +84,7 @@ The authentication section ([SPEC] blocks) must be read before any other section
 
 **Why the manifest matters:**
 
-Without it, an AI model must guess which parts of the document are authoritative. With it, even small (7B) models know exactly what to read and what to skip. The difference is measurable in factual accuracy, especially on longer documents.
+Without it, an AI model must guess which parts of the document are authoritative. With it, the model and the parser know which blocks to read first and which to fetch when more context is needed.
 
 ---
 

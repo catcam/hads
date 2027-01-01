@@ -131,8 +131,8 @@ Real-world measurements of HADS applied to production codebases:
 ## Getting started
 
 1. Read [SPEC.md](SPEC.md) — the full standard (15 min)
-2. Look at [examples/](examples/) — real documents in HADS format
-3. Run the validator on your own docs: `python validator/validate.py your-doc.md`
+2. Look at [docs/examples/](docs/examples/) — real documents in HADS format
+3. Run the validator on your own docs: `python validate.py your-doc.md`
 
 ---
 

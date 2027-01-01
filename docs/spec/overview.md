@@ -44,7 +44,7 @@ A standard technical document mixes three types of content:
 | Narrative | "We switched from session auth in 2022 because..." | Low |
 | Failure knowledge | "After password change, all tokens are silently invalidated" | Critical |
 
-An AI reading a HADS document can skip all narrative content and focus only on `[SPEC]` and `[BUG]` blocks. For a typical 2000-word technical document, this reduces token consumption by 50–70% with no loss of factual accuracy.
+An AI reading a HADS document can skip all narrative content and focus only on `[SPEC]` and `[BUG]` blocks. On the example documents, reading `[SPEC]` and `[BUG]` removes about 12% of tokens on average (21.5% across 64 real development-session reads). Answers located in those blocks were all preserved; answers that live only in `[NOTE]` blocks are lost, so an agent must be able to fetch `[NOTE]` when a question needs it. See the paper (v1.2.0, §3).
 
 ---
 

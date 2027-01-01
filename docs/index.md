@@ -37,9 +37,9 @@ An AI model reading a HADS document knows:
 1. The manifest tells it which blocks are authoritative
 2. `[SPEC]` blocks contain only machine-readable facts — no filler
 3. `[BUG]` blocks contain hard-won knowledge it should never skip
-4. `[NOTE]` blocks are safe to skip under token pressure
+4. `[NOTE]` blocks can be skipped under token pressure and fetched when a question needs them
 
-The result: **smaller models extract correct facts**, larger models waste fewer tokens, and human readers still get the narrative context they need.
+The result: models read the authoritative blocks first, fetch context only when needed, and human readers still get the narrative context they need.
 
 ---
 
@@ -104,7 +104,7 @@ Fix: Re-authenticate and store new token. Check for 401 after any account operat
 | Tool | What it does |
 |------|-------------|
 | [hads-skills](https://github.com/catcam/hads-skills) | Universal skill — converts any doc to HADS in Claude Code, Cursor, system prompt |
-| [LangChain HADSLoader](ecosystem.md#langchain) | Document loader that filters by block type. 34–55% token reduction vs full load (measured) |
+| [LangChain HADSLoader](ecosystem.md#langchain) | Document loader that filters by block type. Token reduction depends on the document and the blocks loaded (12–24% on average on the example corpus; see the paper) |
 | [validate.py](spec/validation.md) | CLI validator — checks any Markdown file for HADS compliance |
 
 ---

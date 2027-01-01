@@ -132,7 +132,7 @@ A valid HADS document must have:
 - All block tags bold: `**[SPEC]**` not `[SPEC]` not *[SPEC]*
 - `[BUG]` blocks contain at minimum symptom + fix
 
-Validator: `python hads/validator/validate.py <file.md>`
+Validator: `python validate.py <file.md>`
 Exit codes: 0=valid, 1=missing required element, 2=malformed tag, 3=BUG missing fields
 
 ---
@@ -163,7 +163,7 @@ User: *"What does this API do?"* (HADS doc provided)
 **[NOTE]**
 HADS exists because AI models increasingly read documentation before humans do. The format optimizes for this reality without sacrificing human readability.
 
-Key insight: the AI manifest is the core innovation. It lets even small (7B) models know what to read and what to skip — without requiring them to reason about document structure. Explicit is better than implicit for model consumption.
+Key insight: the AI manifest is the core innovation. It tells the model and the parser which blocks to read first and which to fetch when more context is needed — without requiring the model to reason about document structure. Explicit is better than implicit for model consumption.
 
 When generating HADS, think of `[SPEC]` as the API surface and `[NOTE]` as the comments. `[BUG]` blocks are the most valuable content — they represent hard-won knowledge that saves others from hitting the same wall.
 

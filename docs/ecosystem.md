@@ -52,7 +52,7 @@ loader = HADSLoader("api-reference.md", block_types=["SPEC", "NOTE"])
 docs = loader.load()
 ```
 
-**Token reduction:** depends on the document and the block types loaded. On the example corpus, `[SPEC]`+`[BUG]` removes 12.2% of tokens on average and `[SPEC]` alone 24.3% (which also drops known bugs). See the paper (v1.2.0, §3.1).
+**Token reduction:** depends on the document and the block types loaded. On the example corpus, `[SPEC]`+`[BUG]` removes 12.2% of tokens on average and `[SPEC]` alone 24.3% (which also drops known bugs). See the paper (v1.2.1, §3.1).
 
 **Metadata per document chunk:**
 
